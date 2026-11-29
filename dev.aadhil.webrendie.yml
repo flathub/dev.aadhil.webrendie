@@ -30,5 +30,5 @@ modules:
       - type: archive
         only-arches:
           - x86_64
-        url: https://aadhil.dev/media/releases/webrendie/webrendie-linux-x86_64-1.1.2.tar.xz
-        sha256: 'ce92e88d14d3901d1ddfb20f1b3df41bf199d286f887907f20f0093e5211b0d4'
+        url: https://aadhil.dev/media/releases/webrendie/webrendie-linux-x86_64-1.2.0.tar.xz
+        sha256: '667f75a7383ae34b635148ab6d60c2a15f377205431b2a4b03affc748552a2f5'
