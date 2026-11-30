@@ -1,6 +1,9 @@
 app-id: dev.aadhil.webrendie
 runtime: org.gnome.Platform
-runtime-version: '51'
+# Temporarily on GNOME 50: since the GL.default 26.08 update (2026-11-30, Mesa
+# 26.2.8), which GNOME 51 uses, GTK cannot create an OpenGL context on Wayland,
+# so the Flutter window never draws. Move back to 51 once that is fixed.
+runtime-version: '50'
 sdk: org.gnome.Sdk
 command: webrendie
 
